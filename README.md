@@ -2,7 +2,7 @@
 
 Implémentation en Python des sémantiques d'argumentation abstraite de Dung (1995) : conflict-free, admissibilité, extensions **grounded**, **complete**, **preferred** et **stable**, avec un parser pour un format de graphe simple (`arg(x).` / `att(x,y).`).
 
-Projet réalisé dans le cadre de la L3 Informatique (parcours Intelligence Artificielle) — Université Côte d'Azur, cours de Serena Villata.
+Projet réalisé dans le cadre de la L3 Informatique (parcours Intelligence Artificielle) — Université Côte d'Azur.
 
 ## Ce que ça fait
 
